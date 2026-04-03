@@ -1,0 +1,45 @@
+/* 1. Import des polices Google */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* 2. Import des composants (Ordre crucial pour le design) */
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* 3. Styles globaux */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #F7F7F7; /* Un gris très clair pour faire ressortir tes cartes blanches */
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 4. Le Container (Version moderne et flexible) */
+/* Au lieu de fixer des largeurs (900px, 700px), on utilise max-width */
+.container {
+  width: 90%;            /* Prend 90% de l'écran sur mobile */
+  max-width: 950px;      /* Mais ne dépasse jamais 950px sur grand ordi */
+  margin: 0 auto;        /* Centre le bloc au milieu de la page */
+}
+
+/* 5. Utilitaires de texte */
+.text-center {
+  text-align: center;
+}
+
+.padded {
+  padding: 50px 0;
+}

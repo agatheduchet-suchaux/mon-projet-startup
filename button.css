@@ -1,0 +1,18 @@
+/* Note : J'ai gardé le nom .btn-blue car c'est celui que tu as dans ton HTML, */
+/* mais on a changé sa couleur pour du rose. */
+.btn-blue {
+  background-color: #FFB7C5; /* Ton rose signature */
+  padding: 16px 36px;
+  border-radius: 4px;
+  color: white;              /* Texte en blanc */
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease; /* Pour que le changement de couleur soit fluide */
+}
+
+/* L'effet quand on passe la souris dessus */
+.btn-blue:hover {
+  background-color: #D87093; /* Un rose plus foncé (plus prononcé) au survol */
+  color: white;
+}

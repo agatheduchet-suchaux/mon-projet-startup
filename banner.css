@@ -1,0 +1,25 @@
+.banner {
+  /* On a bien mis .webp à la fin pour correspondre à ton fichier */
+  background-image: url('../../images/background.webp');
+  
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  color: white;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 50px;
+  margin: 0;
+  /* Petite astuce : une ombre portée pour que le texte blanc se voit bien sans le filtre rose */
+  text-shadow: 0px 1px 10px rgba(0,0,0,0.5);
+}
+
+.banner h2 {
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.9;
+  margin-bottom: 30px;
+  text-shadow: 0px 1px 5px rgba(0,0,0,0.5);
+}

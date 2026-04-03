@@ -1,0 +1,26 @@
+
+/* La grille qui contient les cartes */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* Espace entre les cartes */
+  padding: 30px 0;
+}
+
+/* Le design de la carte (qui est maintenant un lien) */
+.card {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-decoration: none; /* Enlève le soulignement du lien */
+  color: #333;           /* Force la couleur du texte en gris foncé */
+  flex-basis: 300px;     /* Largeur de base */
+  flex-grow: 1;
+  transition: all 0.3s ease; /* Animation fluide pour le survol */
+}
+
+/* Eff
